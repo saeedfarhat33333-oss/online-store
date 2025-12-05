@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجرنا الإلكتروني البسيط</title>
+    <link rel="stylesheet" href="/css/index.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">متجر *أونلاين*</div>
+        <nav>
+            <ul>
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#products">المنتجات</a></li>
+                <li><a href="#about">من نحن</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+        </nav>
+        <div class="cart-icon">
+            🛒 (<span id="cart-count">0</span>)
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>اكتشف أحدث المنتجات *بجودة* عالية!</h1>
+            <p>تسوق بسهولة واستمتع بتجربة فريدة.</p>
+            <a href="#products" class="btn">اكتشف الآن</a>
+        </div>
+    </section>
+
+    <section id="products" class="products-section">
+        <h2>منتجاتنا المميزة</h2>
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="product1.jpg" alt="سماعات لاسلكية">
+                <h3>سماعات لاسلكية</h3>
+                <p class="price">*450* ر.س</p>
+                <button class="buy-btn" data-name="سماعات لاسلكية">اشتري الآن</button>
+            </div>
+
+            <div class="product-card">
+                <img src="product2.jpg" alt="ساعة ذكية">
+                <h3>ساعة ذكية عصرية</h3>
+                <p class="price">*799* ر.س</p>
+                <button class="buy-btn" data-name="ساعة ذكية عصرية">اشتري الآن</button>
+            </div>
+
+            <div class="product-card">
+                <img src="product3.jpg" alt="كاميرا احترافية">
+                <h3>كاميرا احترافية</h3>
+                <p class="price">*2200* ر.س</p>
+                <button class="buy-btn" data-name="كاميرا احترافية">اشتري الآن</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <h2>من نحن 👋</h2>
+        <p>نحن فريق متخصص نسعى لتقديم أفضل تجربة تسوق إلكتروني، مع التركيز على *جودة* المنتجات وسرعة التوصيل. مهمتنا هي
+            إرضاء عملائنا وتقديم منتجات تلبي احتياجاتهم وتفوق توقعاتهم.</p>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2>تواصل معنا 📧</h2>
+        <form class="contact-form">
+            <input type="text" name="name" placeholder="الاسم الكامل" required>
+            <input type="email" name="email" placeholder="البريد الإلكتروني" required>
+            <textarea name="message" placeholder="رسالتك إلينا" rows="5" required></textarea>
+            <button type="submit" class="btn">إرسال الرسالة</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 متجر *أونلاين*. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
